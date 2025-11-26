@@ -1,0 +1,10 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #9b4d4d;
+    margin: 4px;
+    padding: 8px;
+    color: #b7a9a9;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    text-decoration: solid underline;
+}
